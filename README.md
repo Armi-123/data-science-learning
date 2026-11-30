@@ -3,7 +3,6 @@
 This repository contains my hands-on learning and practice in Data Science, including tasks, case studies, and mini projects completed during my 3-month program.
 
 ---
-
 ## 🚀 Skills Covered
 - Data Cleaning & Preprocessing
 - Exploratory Data Analysis (EDA)
