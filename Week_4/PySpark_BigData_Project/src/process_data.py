@@ -1,6 +1,6 @@
 from pyspark.sql.functions import avg, max, min
 
-def process_data(df):
+def process_data(df): 
 
     print("\n🔍 Filtering salary > 50,000...")
     high_salary = df.filter(df.salary > 50000)
