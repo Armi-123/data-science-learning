@@ -24,3 +24,4 @@ def load_data(path=None):
     except Exception as e:
         print("Error loading data:", e)
         return None
+    
