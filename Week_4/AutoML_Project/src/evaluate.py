@@ -8,4 +8,3 @@ def evaluate_model(model, X, y, le):
     disp.plot(cmap=plt.cm.Blues)
     plt.title("Confusion Matrix")
     plt.show()
-    
