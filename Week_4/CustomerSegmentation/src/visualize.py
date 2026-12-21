@@ -6,3 +6,4 @@ def visualize_clusters(data, labels):
     plt.xlabel("Age")
     plt.ylabel("Annual Income")
     plt.show()
+    
