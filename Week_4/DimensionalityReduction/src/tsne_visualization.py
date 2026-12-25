@@ -20,3 +20,4 @@ def run_tsne(data, labels):
     plt.ylabel("t-SNE 2")
     plt.legend()
     plt.show()
+    
