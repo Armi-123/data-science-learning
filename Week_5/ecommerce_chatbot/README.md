@@ -2,7 +2,7 @@
 
 This project is an E-commerce chatbot that answers questions about products, orders, shipping, and return policy.
 
-## Setup
+## Setup 
 
 1. Install Python 3.10+
 2. Create a virtual environment and activate it
